@@ -4,7 +4,7 @@ const en: TranslationKeys = {
   // ─── Meta / SEO ────────────────────────────────────────────────────
   meta: {
     title:       'Diego Rios — Full-Stack Developer',
-    description: 'Full-Stack Developer specialized in backend, mobile, and distributed systems. REST and GraphQL APIs with NestJS, apps with Flutter, SQL and MongoDB databases, CI/CD pipelines on GCP and Docker.',
+    description: 'Full-stack developer in San Pedro Sula, Honduras. I build NestJS APIs, web apps with React/Next.js and Vue/Nuxt, and mobile apps with React Native (Expo) and Flutter.',
   },
 
   // ─── Navbar ────────────────────────────────────────────────────────
@@ -20,10 +20,10 @@ const en: TranslationKeys = {
   // ─── Hero ──────────────────────────────────────────────────────────
   hero: {
     title:    'Full-Stack Developer',
-    subtitle: 'Backend & Mobile',
+    subtitle: 'Backend, Web & Mobile',
     description:
-      'I build scalable APIs, mobile applications, and integrated systems for real businesses.',
-    techStack: ['NestJS', 'Flutter', 'TypeScript', 'PostgreSQL', 'MySQL', 'MongoDB', 'Prisma', 'Firebase', 'Docker'],
+      'I build APIs, mobile apps and web apps that businesses use in their daily operations, from a sales app that works without signal to AI assistants that answer customers on WhatsApp.',
+    techStack: ['TypeScript', 'NestJS', 'GraphQL', 'PostgreSQL', 'MongoDB', 'React Native', 'Flutter', 'Next.js', 'Nuxt', 'Docker'],
     cta: {
       primary:      'View projects',
       primaryHref:  '#projects',
@@ -35,11 +35,17 @@ const en: TranslationKeys = {
   // ─── About ─────────────────────────────────────────────────────────
   about: {
     label:    'About',
-    title:    'I build real solutions, not just code.',
+    title:    'Software that businesses use every day.',
     paragraphs: [
-      'Developer with 1.5 years of experience building backend, mobile, and distributed systems solutions.',
-      'I have worked on e-commerce platforms, multitenant systems, marketing integrations, and mobile apps in production. I have collaborated on international projects with clients from the United States, focusing on scalability and system stability. I have also participated in DevOps processes for continuous integration and deployment (CI/CD) on Google Cloud Platform (GCP) and Docker.',
-      'I specialize in solving complex problems with scalable and efficient architectures. I contribute to architecture design and technical documentation, and communicate in English (C1) with international teams and clients.',
+      'I\'m a full-stack developer in San Pedro Sula, Honduras, with nearly two years of professional experience across backend, web and mobile.',
+      'Since February 2025 I have worked on a B2B sales platform for one of Honduras\'s leading distributors. I led the rewrite of its field-sales app from Flutter to React Native, which 40 sales reps now use all day, and I work on the NestJS and GraphQL API, the SAP integration and the Nuxt back-office.',
+      'I also work freelance for a consulting firm. I am the only engineer on its SaaS, where companies answer their customers on WhatsApp with AI assistants, and I built all of it with NestJS, Next.js and PostgreSQL.',
+      'I have also worked on e-commerce backends, multitenant systems and marketing integrations. Several of those projects were for clients in the United States, and I worked with them in English (C1 level). I have finished all my Systems Engineering classes at UNAH and only the required internship is left before I graduate.',
+    ],
+    stats: [
+      { label: 'Experience', value: 'Nearly 2 years' },
+      { label: 'Projects',   value: '5+' },
+      { label: 'Focus',      value: 'Backend · Web · Mobile' },
     ],
   },
 
@@ -57,33 +63,33 @@ const en: TranslationKeys = {
     items: [
       {
         number: '01',
-        title:  'API Development',
-        description: 'Robust and scalable REST and GraphQL APIs with NestJS or Express, covering authentication, validation, and documentation.',
+        title:  'APIs & Integrations',
+        description: 'REST and GraphQL APIs with NestJS, with authentication, validation and documentation. I also connect them to ERPs like SAP, payment gateways, email platforms and other third-party services.',
       },
       {
         number: '02',
         title:  'Mobile Applications',
-        description: 'Cross-platform apps with Flutter integrated with existing backends and cloud services.',
+        description: 'iOS and Android apps with React Native (Expo) or Flutter, including apps that keep working offline and sync when the signal comes back.',
       },
       {
         number: '03',
-        title:  'Integrations',
-        description: 'Connections to email platforms, marketing tools, payment gateways, and third-party services.',
+        title:  'Web Applications',
+        description: 'Dashboards, admin back-offices and customer portals with React/Next.js or Vue/Nuxt, connected to your API.',
       },
       {
         number: '04',
-        title:  'SaaS / Multitenant Systems',
-        description: 'Multi-client architectures with data isolation, roles, and per-tenant configuration.',
+        title:  'AI Assistants',
+        description: 'Assistants that answer from a company\'s own documents using RAG and pgvector, connected to channels like WhatsApp and running on OpenAI, Anthropic or Google models.',
       },
       {
         number: '05',
-        title:  'System Optimization',
-        description: 'Analysis, refactoring, and performance improvements for legacy or growing systems.',
+        title:  'SaaS / Multitenant Systems',
+        description: 'Platforms for many clients with data kept separate per company, roles, billing and per-tenant configuration.',
       },
       {
         number: '06',
         title:  'DevOps & CI/CD',
-        description: 'Continuous integration and deployment pipelines on Google Cloud Platform (GCP) and Docker containers for reliable production environments.',
+        description: 'Docker containers, CI/CD pipelines with GitHub Actions and deployments on Google Cloud Platform (GCP). On mobile, builds through EAS and over-the-air updates without waiting on a store review.',
       },
     ],
   },
@@ -106,10 +112,13 @@ const en: TranslationKeys = {
     whatsappHref: 'https://wa.me/50498866603',
     github:   'github.com/dandresrp',
     githubHref: 'https://github.com/dandresrp',
+    linkedin: 'linkedin.com/in/dandresrp',
+    linkedinHref: 'https://linkedin.com/in/dandresrp',
     links: {
       email:    'Send email',
       whatsapp: 'WhatsApp',
       github:   'GitHub',
+      linkedin: 'LinkedIn',
     },
     confidentiality:
       'For confidentiality reasons, I cannot share source code from commercial projects, but I can explain architecture and technical decisions on a call.',
