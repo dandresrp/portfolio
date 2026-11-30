@@ -36,24 +36,12 @@ const { about } = t;
 
     <!-- Stats row -->
     <dl class="about__stats reveal-stagger">
-      <div class="about__stat">
-        <dt class="about__stat-label">
-          {locale === 'es' ? 'Experiencia' : 'Experience'}
-        </dt>
-        <dd class="about__stat-value">1.5 {locale === 'es' ? 'años' : 'years'}</dd>
-      </div>
-      <div class="about__stat">
-        <dt class="about__stat-label">
-          {locale === 'es' ? 'Proyectos' : 'Projects'}
-        </dt>
-        <dd class="about__stat-value">5+</dd>
-      </div>
-      <div class="about__stat">
-        <dt class="about__stat-label">
-          {locale === 'es' ? 'Enfoque' : 'Focus'}
-        </dt>
-        <dd class="about__stat-value">Backend · Mobile</dd>
-      </div>
+      {about.stats.map((stat) => (
+        <div class="about__stat">
+          <dt class="about__stat-label">{stat.label}</dt>
+          <dd class="about__stat-value">{stat.value}</dd>
+        </div>
+      ))}
     </dl>
 
   </div>
