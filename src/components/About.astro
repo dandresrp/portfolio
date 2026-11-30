@@ -113,9 +113,16 @@ const { about } = t;
     margin: 0;
   }
 
+  /* Three stats: on two columns the last one spans the row so no empty cell shows. */
+  @media (max-width: 639px) {
+    .about__stat:last-child:nth-child(odd) {
+      grid-column: span 2;
+    }
+  }
+
   @media (min-width: 640px) {
     .about__stats {
-      grid-template-columns: repeat(4, 1fr);
+      grid-template-columns: repeat(3, 1fr);
     }
   }
 
