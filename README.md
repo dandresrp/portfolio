@@ -1,43 +1,27 @@
-# Astro Starter Kit: Minimal
+# dandresrp.dev
 
-```sh
-pnpm create astro@latest -- --template minimal
-```
+Personal site of Diego Rios, full-stack developer. One landing page in Spanish at `/` and English at `/en/`, with sections for About, Projects, Services and Contact.
 
-> 🧑‍🚀 **Seasoned astronaut?** Delete this file. Have fun!
+## Stack
 
-## 🚀 Project Structure
+- [Astro 6](https://astro.build) for static pages and i18n routing
+- [Tailwind CSS 4](https://tailwindcss.com) through `@tailwindcss/vite`
+- TypeScript
 
-Inside of your Astro project, you'll see the following folders and files:
+## Where the content lives
 
-```text
-/
-├── public/
-├── src/
-│   └── pages/
-│       └── index.astro
-└── package.json
-```
+- `src/i18n/es.ts` holds the Spanish text and defines the shape every locale follows
+- `src/i18n/en.ts` holds the English text
+- `src/i18n/projects.ts` holds the project cards in both languages
+- `src/components/` renders those strings, one component per section
 
-Astro looks for `.astro` or `.md` files in the `src/pages/` directory. Each page is exposed as a route based on its file name.
+## Commands
 
-There's nothing special about `src/components/`, but that's where we like to put any Astro/React/Vue/Svelte/Preact components.
+Requires Node 22 (see `.node-version`) and pnpm.
 
-Any static assets, like images, can be placed in the `public/` directory.
-
-## 🧞 Commands
-
-All commands are run from the root of the project, from a terminal:
-
-| Command                   | Action                                           |
-| :------------------------ | :----------------------------------------------- |
-| `pnpm install`             | Installs dependencies                            |
-| `pnpm dev`             | Starts local dev server at `localhost:4321`      |
-| `pnpm build`           | Build your production site to `./dist/`          |
-| `pnpm preview`         | Preview your build locally, before deploying     |
-| `pnpm astro ...`       | Run CLI commands like `astro add`, `astro check` |
-| `pnpm astro -- --help` | Get help using the Astro CLI                     |
-
-## 👀 Want to learn more?
-
-Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
+| Command        | What it does                                 |
+| :------------- | :------------------------------------------- |
+| `pnpm install` | Install dependencies                         |
+| `pnpm dev`     | Start the dev server at `localhost:4321`     |
+| `pnpm build`   | Build the static site into `./dist/`         |
+| `pnpm preview` | Serve the built site locally                 |
