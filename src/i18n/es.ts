@@ -38,7 +38,7 @@ const es = {
       'Soy desarrollador full-stack en San Pedro Sula, Honduras, con casi dos años de experiencia profesional en backend, web y móvil.',
       'Desde febrero de 2025 trabajo en una plataforma de ventas B2B para uno de los distribuidores líderes de Honduras. Lideré la reescritura de la app de ventas en campo de Flutter a React Native, que hoy usan 40 vendedores todo el día, y trabajo en la API con NestJS y GraphQL, la integración con SAP y el back-office en Nuxt.',
       'Además trabajo como freelance para una firma consultora. Soy el único ingeniero de su SaaS, donde las empresas atienden a sus clientes por WhatsApp con asistentes de IA, y lo construí completo con NestJS, Next.js y PostgreSQL.',
-      'En otros proyectos he trabajado en backends de ecommerce, sistemas multitenant e integraciones de marketing, algunos con clientes de Estados Unidos. Terminé todas las clases de Ingeniería en Sistemas en la UNAH y solo me falta la práctica profesional para graduarme. Trabajo en inglés (C1) con equipos y clientes de otros países.',
+      'También he trabajado en backends de ecommerce, sistemas multitenant e integraciones de marketing. Varios de esos proyectos fueron para clientes de Estados Unidos, con quienes trabajé en inglés (nivel C1). Terminé todas las clases de Ingeniería en Sistemas en la UNAH y solo me falta la práctica profesional para graduarme.',
     ],
     stats: [
       { label: 'Experiencia', value: 'Casi 2 años' },

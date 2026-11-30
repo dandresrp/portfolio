@@ -40,7 +40,7 @@ const en: TranslationKeys = {
       'I\'m a full-stack developer in San Pedro Sula, Honduras, with nearly two years of professional experience across backend, web and mobile.',
       'Since February 2025 I have worked on a B2B sales platform for one of Honduras\'s leading distributors. I led the rewrite of its field-sales app from Flutter to React Native, which 40 sales reps now use all day, and I work on the NestJS and GraphQL API, the SAP integration and the Nuxt back-office.',
       'I also work freelance for a consulting firm. I am the only engineer on its SaaS, where companies answer their customers on WhatsApp with AI assistants, and I built all of it with NestJS, Next.js and PostgreSQL.',
-      'Other work includes e-commerce backends, multitenant systems and marketing integrations, some of it for clients in the United States. I have finished all my Systems Engineering classes at UNAH and only the required internship is left before I graduate. I work in English (C1) with teams and clients abroad.',
+      'I have also worked on e-commerce backends, multitenant systems and marketing integrations. Several of those projects were for clients in the United States, and I worked with them in English (C1 level). I have finished all my Systems Engineering classes at UNAH and only the required internship is left before I graduate.',
     ],
     stats: [
       { label: 'Experience', value: 'Nearly 2 years' },

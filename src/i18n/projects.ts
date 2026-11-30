@@ -66,7 +66,7 @@ const projectsEs: Project[] = [
       'Onboarding automatizado de nuevos tenants',
     ],
     technologies: ['NestJS', 'PostgreSQL', 'Prisma'],
-    impact:       'Escalabilidad para múltiples clientes con seguridad de datos garantizada entre tenants.',
+    impact:       'Varios clientes en una sola instancia, cada uno con sus datos separados de los demás.',
   },
   {
     id:          'cdn-storage',
@@ -159,7 +159,7 @@ const projectsEn: Project[] = [
       'Automated onboarding for new tenants',
     ],
     technologies: ['NestJS', 'PostgreSQL', 'Prisma'],
-    impact:       'Scalable multi-client platform with guaranteed data security between tenants.',
+    impact:       'Several clients on one instance, each with its data kept separate from the rest.',
   },
   {
     id:          'cdn-storage',
